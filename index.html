@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tribute — Nelson Mandela</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#f59e0b;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#071029);color:#e6eef8}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:12px;overflow:hidden;flex:0 0 120px;border:2px solid rgba(255,255,255,0.06)}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{font-family:Merriweather,serif;margin:0;font-size:2rem}
+    .lead{color:var(--muted);margin-top:6px}
+
+    .meta{display:flex;gap:12px;margin-left:auto;align-items:center}
+    .chip{background:var(--glass);padding:8px 12px;border-radius:999px;font-weight:600;font-size:0.85rem}
+
+    main{display:grid;grid-template-columns:1fr 340px;gap:28px;margin-top:28px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:22px;border-radius:14px;box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+    article p{line-height:1.6;color:#dcecff}
+    .quote{font-family:Merriweather,serif;font-size:1.05rem;color:var(--accent);border-left:4px solid rgba(245,158,11,0.16);padding-left:14px;margin:16px 0}
+
+    aside h3{margin-top:0}
+    .timeline{list-style:none;padding:0;margin:0}
+    .timeline li{padding:10px 0;border-bottom:1px dashed rgba(255,255,255,0.03)}
+    .timeline time{display:block;color:var(--muted);font-size:0.85rem}
+
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#ffb86b);color:#0b1220}
+    footer{margin-top:28px;color:var(--muted);font-size:0.9rem;text-align:center}
+
+    /* responsive */
+    @media (max-width:900px){main{grid-template-columns:1fr;}.meta{display:none}.avatar{width:96px;height:96px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar card">
+        <img src="https://images.unsplash.com/photo-1531123414780-f8f1f9a5e7b6?auto=format&fit=crop&w=800&q=60" alt="Nelson Mandela Portrait (placeholder)">
+      </div>
+      <div>
+        <h1>Tribute to Nelson Mandela</h1>
+        <p class="lead">A short tribute celebrating courage, resilience, and the relentless pursuit of justice.</p>
+      </div>
+
+      <div class="meta">
+        <div class="chip">Anti‑apartheid Leader</div>
+        <div class="chip">1918 — 2013</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="card" aria-labelledby="about">
+        <h2 id="about">About</h2>
+        <p>Nélson Rolihlahla Mandela remains one of the most inspiring figures of the 20th century. A man born into humble beginnings who chose principle over comfort, Mandela spent 27 years imprisoned for opposing an unjust system. After his release he led a nation through a painful transformation, choosing reconciliation where many expected revenge. His story is a testament to the power of patience, steadfastness, and moral clarity.</p>
+
+        <div class="quote">“I learned that courage was not the absence of fear, but the triumph over it.” — Nelson Mandela</div>
+
+        <h3>Legacy</h3>
+        <p>Mandela’s legacy is not only in laws changed or offices held — it is in the example he set: to forgive but not forget, to negotiate but not yield on justice, and to see in every person the possibility of change. From educational initiatives to human rights movements, his influence echoes around the world.</p>
+
+        <h3>Why he matters today</h3>
+        <p>In a world still grappling with inequality, identity politics, and the fragility of democracy, Mandela’s insistence on humane leadership and shared dignity is a timely lesson. His life encourages leaders and citizens alike to pursue long-term healing rather than short-term victory.</p>
+
+        <p style="margin-top:18px"><a class="btn btn-primary" href="#more">Read short timeline →</a></p>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3 id="more">Short timeline</h3>
+          <ul class="timeline">
+            <li>
+              <strong>1918</strong>
+              <time>Born in Mvezo, South Africa</time>
+            </li>
+            <li>
+              <strong>1962</strong>
+              <time>Arrested and later sentenced to life imprisonment</time>
+            </li>
+            <li>
+              <strong>1990</strong>
+              <time>Released after 27 years in prison</time>
+            </li>
+            <li>
+              <strong>1994</strong>
+              <time>Inaugurated as South Africa’s first Black president</time>
+            </li>
+            <li>
+              <strong>2013</strong>
+              <time>Passed away, leaving an enduring world legacy</time>
+            </li>
+          </ul>
+
+          <h3 style="margin-top:18px">Quick links</h3>
+          <p style="margin:0 0 12px 0;color:var(--muted)">Want to publish this page?</p>
+          <ol style="padding-left:18px;margin:0 0 12px 0;color:var(--muted)">
+            <li>Fork or create a new GitHub repository.</li>
+            <li>Upload <code>index.html</code> (this file) to the repository root.</li>
+            <li>Enable GitHub Pages from Settings → Pages and choose the main branch.</li>
+          </ol>
+          <a class="btn" href="https://github.com/" target="_blank" rel="noopener">Open GitHub</a>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3>Contact</h3>
+          <p style="color:var(--muted);margin:8px 0">Created as an example tribute page. Feel free to edit the text, image, or colors to match your taste.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>Made with care — edit freely. Template includes semantic HTML and simple CSS for teaching purposes.</p>
+    </footer>
+  </div>
+</body>
+</html>
